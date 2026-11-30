@@ -1,4 +1,5 @@
 # Implementing the Binary Search Algorithm
+# Worth 16 steps
 
 def binary_search(search_list, value):
     path_to_target = []
