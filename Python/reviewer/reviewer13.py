@@ -148,3 +148,5 @@
 # - Tries store shared string prefixes and support operations in O(L) time.
 # - Priority queues serve by priority, rather than insertion order alone.
 # - heapq is a min-heap: heappop returns the smallest item.
+
+# My score is 19 out of 20
