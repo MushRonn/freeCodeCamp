@@ -165,3 +165,6 @@
 # - A full table may use O(n) space; keeping only required prior values can
 #   reduce auxiliary space to O(1).
 # - Always define base cases and the meaning of each stored DP value clearly.
+
+
+# My Score is 10/0 or 100%
